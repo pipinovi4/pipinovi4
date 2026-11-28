@@ -7,7 +7,6 @@ I build backend systems from domain logic to deployment: APIs, data models and b
 
 **Selected work**
 
-- **FinControl** — role-based credit operations platform (applications, workflows, documents, async notifications, reporting). FastAPI · PostgreSQL · Next.js · RabbitMQ · Docker. *Private client project under NDA*
 - **[telegram-wizard-engine](https://github.com/pipinovi4/telegram-wizard-engine)** — configurable engine for multilingual, stateful Telegram form workflows with validation, branching and drafts
 - **[cloudflare-edge-guard](https://github.com/pipinovi4/cloudflare-edge-guard)** + **[ubuntu-vps-bootstrap](https://github.com/pipinovi4/ubuntu-vps-bootstrap)** — idempotent server hardening and Docker Compose deployment toolkits
 - **[backprop-lab-cpp](https://github.com/pipinovi4/backprop-lab-cpp)** — C++17 neural-network lab: custom tensors, manual backprop, attention, Transformer-style experiments
