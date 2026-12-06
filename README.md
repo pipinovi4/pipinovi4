@@ -2,18 +2,18 @@
 
 Python backend engineer in Kraków. I like turning messy real-world processes into clear data models, APIs that are hard to misuse and deployments that don't need me at 3 a.m.
 
-**Open to remote roles across Europe:** full-time, part-time or B2B.
+**Open to remote roles in Europe and the US (EU/US hours):** full-time, part-time or B2B.
 
 #### 🏦 Featured: [Credit Operations Platform](https://github.com/pipinovi4/credit-operations-platform)
 
 An anonymized version of a credit-operations system I built for a private client and ran in production. Applicants use a multilingual Telegram bot; the team works in a role-based dashboard.
 
-`FastAPI` · `251 endpoints` · `RBAC` · `RabbitMQ retry + DLQ` · `Next.js` · `Docker Compose demo`
+`FastAPI` · `240+ endpoints` · `RBAC` · `RabbitMQ retry + DLQ` · `Next.js` · `Docker Compose demo`
 
 #### Also built
 
 - **[telegram-wizard-engine](https://github.com/pipinovi4/telegram-wizard-engine)**: multilingual, stateful Telegram forms
-- **[signal-desk](https://github.com/pipinovi4/signal-desk)**: an AI hub that filters and summarizes notifications
+- **[signal-desk](https://github.com/pipinovi4/signal-desk)** (in progress): an AI hub that filters and summarizes notifications
 - **[cloudflare-edge-guard](https://github.com/pipinovi4/cloudflare-edge-guard)** · **[ubuntu-vps-bootstrap](https://github.com/pipinovi4/ubuntu-vps-bootstrap)**: VPS hardening and deployment toolkits
 - **[backprop-lab-cpp](https://github.com/pipinovi4/backprop-lab-cpp)**: neural networks from scratch in C++17
 
