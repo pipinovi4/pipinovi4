@@ -7,6 +7,7 @@ Python backend engineer in Kraków. I like turning messy real-world processes in
 #### 🏦 Featured: [Credit Operations Platform](https://github.com/pipinovi4/credit-operations-platform)
 
 An anonymized version of a credit-operations system I built for a private client and ran in production. Applicants use a multilingual Telegram bot; the team works in a role-based dashboard.
+
 `FastAPI` · `251 endpoints` · `RBAC` · `RabbitMQ retry + DLQ` · `Next.js` · `Docker Compose demo`
 
 #### Also built
