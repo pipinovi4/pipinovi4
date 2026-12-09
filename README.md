@@ -21,4 +21,4 @@ Off the clock: [MIT math courses](https://github.com/pipinovi4/mit-mathematics) 
 
 **Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, RabbitMQ, Docker, Nginx, Linux, GitHub Actions, Next.js, TypeScript, C++
 
-🌐 [mykytabozhenko.site](https://mykytabozhenko.site) · 💼 [LinkedIn](https://www.linkedin.com/in/mykyta-bozhenko-1b0663426/) · 📄 [CV](https://mykytabozhenko.site/Mykyta_Bozhenko_CV.pdf)
+🌐 [mykytabozhenko.site](https://mykytabozhenko.site) · 💼 [LinkedIn](https://www.linkedin.com/in/mykyta-bozhenko/) · 📄 [CV](https://mykytabozhenko.site/Mykyta_Bozhenko_CV.pdf)
